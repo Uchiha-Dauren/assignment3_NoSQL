@@ -1,0 +1,9 @@
+{
+  "_id": {"$oid": "676d1a0000000000000000b1"},
+  "name": "Family apartment",
+  "address": {"city": "Astana", "street": "Turan Avenue 37"},
+  "rooms": [
+    {"_id": {"$oid": "676d1a0000000000000000c1"}, "name": "Bedroom", "floor": 1},
+    {"_id": {"$oid": "676d1a0000000000000000c2"}, "name": "Kitchen", "floor": 1}
+  ]
+}

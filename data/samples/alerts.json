@@ -1,0 +1,14 @@
+{
+  "_id": {"$oid": "676d1a0000000000000000f1"},
+  "homeId": {"$oid": "676d1a0000000000000000b1"},
+  "device": {
+    "_id": {"$oid": "676d1a0000000000000000d1"},
+    "name": "Bedroom thermometer",
+    "roomName": "Bedroom"
+  },
+  "type": "too_high",
+  "value": 27.3,
+  "status": "open",
+  "createdAt": {"$date": "2026-12-26T10:02:00Z"},
+  "resolvedAt": null
+}

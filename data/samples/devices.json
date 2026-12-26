@@ -1,0 +1,11 @@
+{
+  "_id": {"$oid": "676d1a0000000000000000d1"},
+  "homeId": {"$oid": "676d1a0000000000000000b1"},
+  "room": {"_id": {"$oid": "676d1a0000000000000000c1"}, "name": "Bedroom"},
+  "name": "Bedroom thermometer",
+  "type": "temperature",
+  "unit": "C",
+  "status": "online",
+  "limits": {"min": 17.5, "max": 26.5},
+  "lastReading": {"value": 27.3, "time": {"$date": "2026-12-26T10:02:00Z"}}
+}
